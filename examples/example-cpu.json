@@ -1,0 +1,15 @@
+{
+  "name": "my-custom-intel-cpu",
+  "vendor": "intel",
+  "family": "Skylake-SP",
+  "flags": [
+    "fpu", "vme", "de", "pse", "tsc", "msr", "pae", "mce", "cx8", "apic",
+    "sep", "mtrr", "pge", "mca", "cmov", "pat", "pse36", "clflush", "dts",
+    "acpi", "mmx", "fxsr", "sse", "sse2", "ht", "syscall", "nx", "lm",
+    "constant_tsc", "rep_good", "xtopology", "nonstop_tsc", "cpuid",
+    "tsc_reliable", "aes", "xsave", "avx", "f16c", "rdrand", "lahf_lm",
+    "tpr_shadow", "ept", "vpid", "fsgsbase", "tsc_adjust", "umip", "pti",
+    "avx2", "smep", "bmi1", "clflushopt", "bmi2", "invpcid", "rdseed",
+    "smap", "xsavec"
+  ]
+}

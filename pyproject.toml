@@ -1,0 +1,11 @@
+# Minimal, dependency-free package metadata. The tool runs directly from this
+# source tree (no installation needed): `python3 -m cpu_flag_check ...`
+[project]
+name = "cpu-flag-check"
+version = "0.1.0"
+description = "Find CPU flags common across architectures for KVM CPU profiles (AMD/Intel)"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+cpu-flag-check = "cpu_flag_check.cli:main"

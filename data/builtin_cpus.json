@@ -1,0 +1,70 @@
+{
+  "$schema": "cpu_flag_check/builtin_cpus.json v1",
+  "note": "Built-in database is BEST-EFFORT, compiled from public documentation and typical /proc/cpuinfo dumps. It is for illustration/offline testing only. Verify against vendor documentation or a real dump from your own hosts (import via --files or --from-proc) before producing a production KVM profile.",
+  "canonical_order": "intel-style / QEMU-style flag names",
+  "cpus": [
+    {
+      "name": "intel-skylake-sp",
+      "vendor": "intel",
+      "family": "Skylake-SP",
+      "provenance": "best-effort from public docs and typical /proc/cpuinfo dumps; verify",
+      "flags": [
+        "fpu", "vme", "de", "pse", "tsc", "msr", "pae", "mce", "cx8", "apic",
+        "sep", "mtrr", "pge", "mca", "cmov", "pat", "pse36", "clflush", "dts",
+        "acpi", "mmx", "fxsr", "sse", "sse2", "ss", "ht", "syscall", "nx",
+        "lm", "constant_tsc", "rep_good", "nopl", "xtopology", "nonstop_tsc",
+        "cpuid", "tsc_reliable", "aes", "xsave", "avx", "f16c", "rdrand",
+        "lahf_lm", "tpr_shadow", "ept", "vpid", "fsgsbase", "tsc_adjust",
+        "umip", "pti", "avx2", "smep", "bmi1", "avx512f", "avx512dq",
+        "avx512cd", "avx512bw", "avx512vl", "clflushopt", "bmi2", "invpcid",
+        "rdseed", "smap", "xsavec", "vmx"
+      ]
+    },
+    {
+      "name": "intel-skylake-client",
+      "vendor": "intel",
+      "family": "Skylake-Client",
+      "provenance": "best-effort from public docs and typical /proc/cpuinfo dumps; verify",
+      "flags": [
+        "fpu", "vme", "de", "pse", "tsc", "msr", "pae", "mce", "cx8", "apic",
+        "sep", "mtrr", "pge", "mca", "cmov", "pat", "pse36", "clflush", "dts",
+        "acpi", "mmx", "fxsr", "sse", "sse2", "ss", "ht", "syscall", "nx",
+        "lm", "constant_tsc", "rep_good", "nopl", "xtopology", "nonstop_tsc",
+        "cpuid", "tsc_reliable", "aes", "xsave", "avx", "f16c", "rdrand",
+        "lahf_lm", "tpr_shadow", "ept", "vpid", "fsgsbase", "tsc_adjust",
+        "umip", "pti", "avx2", "smep", "bmi1", "clflushopt", "bmi2",
+        "invpcid", "rdseed", "smap", "xsavec", "vmx"
+      ]
+    },
+    {
+      "name": "amd-epyc-rome",
+      "vendor": "amd",
+      "family": "EPYC Rome (Zen 2)",
+      "provenance": "best-effort from public docs and typical /proc/cpuinfo dumps; verify",
+      "flags": [
+        "fpu", "vme", "de", "pse", "tsc", "msr", "pae", "mce", "cx8", "apic",
+        "sep", "mtrr", "pge", "mca", "cmov", "pat", "pse36", "clflush",
+        "mmx", "fxsr", "sse", "sse2", "ht", "syscall", "nx", "mmxext",
+        "fxsr_opt", "lm", "3dnowext", "3dnow", "up", "extapic", "svm",
+        "pclmulqdq", "ssse3", "cx16", "sse4_1", "sse4_2", "x2apic", "popcnt",
+        "tsc_deadline_timer", "aes", "avx", "avx2", "fma", "f16c", "rdrand",
+        "fsgsbase", "npt"
+      ]
+    },
+    {
+      "name": "amd-epyc-milan",
+      "vendor": "amd",
+      "family": "EPYC Milan (Zen 3)",
+      "provenance": "best-effort from public docs and typical /proc/cpuinfo dumps; verify",
+      "flags": [
+        "fpu", "vme", "de", "pse", "tsc", "msr", "pae", "mce", "cx8", "apic",
+        "sep", "mtrr", "pge", "mca", "cmov", "pat", "pse36", "clflush",
+        "mmx", "fxsr", "sse", "sse2", "ht", "syscall", "nx", "mmxext",
+        "fxsr_opt", "lm", "3dnowext", "3dnow", "up", "extapic", "svm",
+        "pclmulqdq", "ssse3", "cx16", "sse4_1", "sse4_2", "x2apic", "popcnt",
+        "tsc_deadline_timer", "aes", "avx", "avx2", "fma", "f16c", "rdrand",
+        "fsgsbase", "npt"
+      ]
+    }
+  ]
+}
