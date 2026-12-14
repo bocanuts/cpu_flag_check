@@ -20,10 +20,15 @@ source tree.
 
 ## ⚠️  Built-in database is BEST-EFFORT
 
-The built-in models (`intel-skylake-sp`, `intel-skylake-client`,
-`amd-epyc-rome`, `amd-epyc-milan`) ship approximate flag lists compiled from
+The built-in models ship approximate flag lists compiled from
 public documentation and typical `/proc/cpuinfo` dumps. They are included for
-illustration and offline testing.
+illustration and offline testing. The database spans two generations of
+current-gen families per vendor:
+
+- Intel: `intel-skylake-sp`, `intel-skylake-client` (illustrative baseline),
+  `intel-sapphire-rapids`, `intel-granite-rapids`, `intel-arrow-lake`
+- AMD: `amd-epyc-rome`, `amd-epyc-milan` (illustrative baseline),
+  `amd-epyc-genoa`, `amd-epyc-turin`, `amd-ryzen-9000`
 
 **Do not use the built-in data for production profiles.** For a real profile,
 import real dumps:
